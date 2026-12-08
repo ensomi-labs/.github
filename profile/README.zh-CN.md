@@ -51,7 +51,7 @@ ensomi 是音乐与游戏前沿的开放研究，为谱师、玩家，以及所�
 - **从一份时间轴开始**：放入一首歌，得到红线已经就位的 `.osu`。
 - **用耳朵修正**：标出你听到的位置，N1 会重新计算它周围的时间轴，其余部分保持不动。
 - **听懂音乐如何构成**：我们正在验证它能否读懂一首歌的律动、起音、奇数拍和层次，而不只是画一张网格。
-- **在它之上创造**：面向音乐游戏写谱和开源 DAW 工具的开放基础设施，采用 MIT 协议，代码一并开放。
+- **在它之上创造**：面向音乐游戏写谱和开源 DAW 工具的开放基础设施，代码与协议采用 Apache-2.0，开放权重与数据集采用 CC-BY-4.0。
 
 ### R3：会听音乐的谱面
 
@@ -73,10 +73,10 @@ R2 排列音符时，听不到这首歌。所以长条会脱离音乐，谱面�
 
 ensomi 诞生于 osu!mania 社区。它的模型从谱师写的谱面中学习，它的键型词汇从谱师读谱的方式中学习。我们把所得作为公共资源回馈给社区：
 
-- **开放权重**：[Ensomi R2](https://huggingface.co/sed-i/ensomi-r2)（MIT）和 [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) 的模型权重已在 Hugging Face 公开。
-- **开放数据集**：[键型标注数据集](https://huggingface.co/datasets/sed-i/mania-pattern-annotations)（MIT）；你发给我们的谱面反馈和数据集反馈，也会以 CC BY 4.0 协议公开，并按你选择的名字署名。
+- **开放权重**：[Ensomi R2](https://huggingface.co/sed-i/ensomi-r2)（MIT）和 [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) 的模型权重已在 Hugging Face 公开；未来的开放权重将采用 CC-BY-4.0 发布。
+- **开放数据集**：[键型标注数据集](https://huggingface.co/datasets/sed-i/mania-pattern-annotations)（MIT）；未来的开放数据集，以及你发给我们的谱面反馈和数据集反馈，都会以 CC-BY-4.0 协议公开，并按你选择的名字署名。
 - **开放研究**：我们公开了 [R2 报告](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_system.md)和[数据来源报告](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_data_provenance.md)等研究报告（英文）。
-- **开放源代码**：我们的代码是开源的。
+- **开放源代码**：我们的代码和协议以 Apache-2.0 开源。
 
 优化什么、开发什么，都以大家的反馈为依据。
 

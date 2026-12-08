@@ -55,7 +55,7 @@ ensomi（えんそみ）は、音楽と遊びのフロンティアを探求す�
 - **テンポマップから始める**：曲を入れると、赤線の入った `.osu` が返ってきます。
 - **耳で直す**：聴こえたところに印をつければ、N1 がその前後のタイミングを計算し直します。ほかの部分はそのままです。
 - **音楽の組み立てを聴き取る**：グリッドを引くだけでなく、パルス、アタック、変拍子、レイヤーといった曲の組み立てを読み解けるかどうかを検証しています。
-- **その上につくる**：リズムゲームの譜面制作とオープンな DAW ツールのためのオープンな基盤です。コードも含めて MIT ライセンスです。
+- **その上につくる**：リズムゲームの譜面制作とオープンな DAW ツールのためのオープンな基盤です。コードとプロトコルは Apache-2.0、オープンウェイトとデータセットは CC-BY-4.0 で公開します。
 
 ### R3：音を聴く譜面
 
@@ -78,10 +78,10 @@ R2 は曲を聴かずに配置を決めています。そのためロングノ�
 ensomi は osu!mania のコミュニティから生まれました。モデルはマッパーが作った譜面から学び、パターンの語彙はマッパーの譜面の読み方から学んでいます。
 そうして得たものは、誰もが使える公共の資源としてお返しします。
 
-- **オープンウェイト**：[Ensomi R2](https://huggingface.co/sed-i/ensomi-r2)（MIT）と [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) のモデルの重みを Hugging Face で公開しています。
-- **オープンデータセット**：[譜面パターンのアノテーション](https://huggingface.co/datasets/sed-i/mania-pattern-annotations)（MIT）。みなさんから届いた譜面とデータセットへのフィードバックも、お名前のクレジット付きで CC BY 4.0 のもとに公開します。
+- **オープンウェイト**：[Ensomi R2](https://huggingface.co/sed-i/ensomi-r2)（MIT）と [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) のモデルの重みを Hugging Face で公開しています。今後のオープンウェイトは CC-BY-4.0 で公開します。
+- **オープンデータセット**：[譜面パターンのアノテーション](https://huggingface.co/datasets/sed-i/mania-pattern-annotations)（MIT）。今後のオープンデータセットや、みなさんから届いた譜面・データセットへのフィードバックは、お名前のクレジット付きで CC-BY-4.0 のもとに公開します。
 - **オープンリサーチ**：[R2 レポート](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_system.md)や[データの出所](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_data_provenance.md)などの研究レポートを公開しています（英語）。
-- **オープンソース**：私たちのコードはオープンソースです。
+- **オープンソース**：私たちのコードとプロトコルは Apache-2.0 のオープンソースです。
 
 何を良くするか、何を作るか。どちらも、みなさんの声をもとに決めます。
 

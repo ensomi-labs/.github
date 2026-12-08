@@ -80,7 +80,8 @@ starting with timing.
 - **Hear how music is built.** We are testing whether it can work out a song's
   pulse, attacks, odd meters and layers, rather than only drawing a grid.
 - **Build on it.** Open infrastructure for rhythm-game charting and open DAW
-  tools: MIT-licensed, code included.
+  tools: Apache-2.0 for code and protocols, CC-BY-4.0 for open weights and
+  datasets.
 
 ### R3: charts that listen
 
@@ -116,10 +117,10 @@ ensomi grew out of the osu!mania community. Its models learn from charts that
 mappers made, and its pattern vocabulary from how mappers read them. We give
 that back as a public service:
 
-- **Open weights.** [Ensomi R2](https://huggingface.co/sed-i/ensomi-r2) (MIT) and [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) on Hugging Face.
-- **Open datasets.** The [mania pattern annotations](https://huggingface.co/datasets/sed-i/mania-pattern-annotations) (MIT), and the chart and dataset feedback you send us, published under CC BY 4.0 with your credit.
+- **Open weights.** [Ensomi R2](https://huggingface.co/sed-i/ensomi-r2) (MIT) and [R1](https://huggingface.co/sed-i/pulsefield-r1-restored) on Hugging Face; future open weights will be released under CC-BY-4.0.
+- **Open datasets.** The [mania pattern annotations](https://huggingface.co/datasets/sed-i/mania-pattern-annotations) (MIT); future open datasets, along with the chart and dataset feedback you send us, are published under CC-BY-4.0 with your credit.
 - **Open research.** Our reports are public, such as the [R2 report](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_system.md) and its [data provenance](https://github.com/ensomi-labs/ensomi-model/blob/main/docs/research/r2_data_provenance.md).
-- **Open code.** Our code is open source.
+- **Open code.** Our code and protocols are open source under Apache-2.0.
 
 Human feedback decides both what we optimize and what we choose to build.
 
